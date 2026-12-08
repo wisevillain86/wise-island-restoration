@@ -12,7 +12,7 @@
     ownerName: 'Darrin Wise',
     phoneDisplay: '(934) 236-1961',
     email: 'darrinwisejr@gmail.com',
-    domain: 'wiseislandrestoration.com',
+    domain: 'wisevillain86.github.io/wise-island-restoration',
     webhookUrl: ''
   };
 
@@ -23,8 +23,11 @@
       const parsed = JSON.parse(raw);
       if (parsed.phoneDisplay === '(631) 555-0199') {
         parsed.phoneDisplay = DEFAULT_SETTINGS.phoneDisplay;
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...DEFAULT_SETTINGS, ...parsed }));
       }
+      if (parsed.domain === 'wiseislandrestoration.com') {
+        parsed.domain = DEFAULT_SETTINGS.domain;
+      }
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...DEFAULT_SETTINGS, ...parsed }));
       return { ...DEFAULT_SETTINGS, ...parsed };
     } catch (e) {
       return { ...DEFAULT_SETTINGS };
@@ -155,7 +158,7 @@
           </div>
           <div class="form-group full">
             <label for="set-domain">Website Domain</label>
-            <input type="text" id="set-domain" placeholder="wiseislandrestoration.com" required />
+            <input type="text" id="set-domain" placeholder="wisevillain86.github.io/wise-island-restoration" required />
           </div>
           <div class="form-group full">
             <label for="set-webhook">Google Apps Script Web App URL (Optional)</label>

@@ -22,7 +22,7 @@ const BUSINESS_CONFIG = {
   ownerName: 'Darrin Wise',
   phone: '(934) 236-1961',
   email: 'darrinwisejr@gmail.com',
-  domain: 'https://wiseislandrestoration.com',
+  domain: 'https://wisevillain86.github.io/wise-island-restoration',
   leadsSheetName: 'Leads & Quotes',
   dispatchSheetName: 'Dispatch Ledger',
   minServiceCall: 150.0,
