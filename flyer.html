@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
   <style>
     body {
       background: #0D0F12;
@@ -62,8 +62,16 @@
 
     .flyer-header {
       padding: 0.22in 0.42in 0.16in;
-      border-bottom: 2px solid #2D333B;
-      background: linear-gradient(180deg, #1B2027 0%, #121417 100%);
+      border-bottom: 2px solid #3A424E;
+      background:
+        repeating-linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.03) 0px,
+          rgba(255, 255, 255, 0.03) 2px,
+          rgba(0, 0, 0, 0.22) 2px,
+          rgba(0, 0, 0, 0.22) 14px
+        ),
+        linear-gradient(180deg, #1E242D 0%, #121519 100%);
     }
 
     .flyer-brand-row {
