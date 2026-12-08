@@ -37,7 +37,6 @@
     .flyer-sheet {
       width: 8.5in;
       min-height: 11in;
-      max-height: 11in;
       background: #121417;
       color: #F3F4F6;
       border: 1px solid #2D333B;
@@ -45,25 +44,24 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      overflow: hidden;
       position: relative;
     }
 
     .flyer-top-bar {
       background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
       color: #121417;
-      padding: 10px 0.45in;
+      padding: 8px 0.42in;
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-weight: 800;
-      font-size: 11.5pt;
+      font-size: 10.5pt;
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
 
     .flyer-header {
-      padding: 0.34in 0.45in 0.22in;
+      padding: 0.22in 0.42in 0.16in;
       border-bottom: 2px solid #2D333B;
       background: linear-gradient(180deg, #1B2027 0%, #121417 100%);
     }
@@ -72,12 +70,12 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
     }
 
     .flyer-company {
       font-family: var(--font-display);
-      font-size: 32pt;
+      font-size: 29pt;
       font-weight: 800;
       letter-spacing: 0.03em;
       line-height: 0.95;
@@ -87,16 +85,16 @@
 
     .flyer-tagline {
       color: #F59E0B;
-      font-size: 11pt;
+      font-size: 10pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      margin-top: 4px;
+      margin-top: 3px;
     }
 
     .flyer-hero-banner {
-      margin-top: 14px;
-      padding: 14px 18px;
+      margin-top: 10px;
+      padding: 11px 15px;
       border-radius: 8px;
       background: rgba(245, 158, 11, 0.12);
       border-left: 5px solid #F59E0B;
@@ -104,43 +102,45 @@
 
     .flyer-hero-banner h2 {
       font-family: var(--font-display);
-      font-size: 25pt;
-      margin: 0 0 4px;
+      font-size: 22pt;
+      margin: 0 0 3px;
       color: #FFFFFF;
       line-height: 1;
     }
 
     .flyer-hero-banner p {
       margin: 0;
-      font-size: 10pt;
+      font-size: 9.2pt;
+      line-height: 1.38;
       color: #D1D5DB;
     }
 
     .flyer-body {
-      padding: 0.22in 0.45in;
+      padding: 0.16in 0.42in;
       flex: 1;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      justify-content: space-between;
+      gap: 11px;
     }
 
     .flyer-pillars {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
+      gap: 9px;
     }
 
     .flyer-pillar {
       background: #1C2026;
       border: 1px solid #2D333B;
       border-radius: 7px;
-      padding: 10px 12px;
+      padding: 8px 10px;
     }
 
     .flyer-pillar strong {
       display: block;
       font-family: var(--font-display);
-      font-size: 13pt;
+      font-size: 12pt;
       color: #10B981;
       letter-spacing: 0.04em;
       text-transform: uppercase;
@@ -148,19 +148,19 @@
     }
 
     .flyer-pillar span {
-      font-size: 8.8pt;
+      font-size: 8.2pt;
       color: #D1D5DB;
-      line-height: 1.35;
+      line-height: 1.3;
       display: block;
     }
 
     .rate-section-title {
       font-family: var(--font-display);
-      font-size: 16pt;
+      font-size: 14.5pt;
       color: #F59E0B;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      margin: 0 0 8px;
+      margin: 0 0 6px;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
@@ -179,16 +179,17 @@
       background: #262C35;
       color: #F59E0B;
       text-align: left;
-      font-size: 8.5pt;
+      font-size: 8pt;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      padding: 9px 12px;
+      padding: 7px 11px;
       border-bottom: 1px solid #3E4652;
     }
 
     .rate-table td {
-      padding: 10px 12px;
-      font-size: 9.5pt;
+      padding: 7.5px 11px;
+      font-size: 8.8pt;
+      line-height: 1.3;
       border-bottom: 1px solid #2D333B;
       vertical-align: middle;
     }
@@ -199,7 +200,7 @@
 
     .rate-price {
       font-family: var(--font-display);
-      font-size: 14pt;
+      font-size: 13pt;
       font-weight: 800;
       color: #FFFFFF;
       white-space: nowrap;
@@ -208,17 +209,18 @@
 
     .rate-sub {
       display: block;
-      font-size: 8.2pt;
+      font-size: 7.8pt;
       color: #9CA3AF;
-      margin-top: 2px;
+      margin-top: 1px;
     }
 
     .corridor-strip {
       background: #1C2026;
       border: 1px solid #2D333B;
       border-radius: 7px;
-      padding: 10px 14px;
-      font-size: 9pt;
+      padding: 8px 12px;
+      font-size: 8.4pt;
+      line-height: 1.35;
       color: #D1D5DB;
     }
 
@@ -231,49 +233,49 @@
     .flyer-footer {
       background: #1C2026;
       border-top: 3px solid #F59E0B;
-      padding: 0.22in 0.45in;
+      padding: 0.16in 0.42in;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
+      gap: 16px;
     }
 
     .flyer-contact-block h3 {
       font-family: var(--font-display);
-      font-size: 16pt;
+      font-size: 14.5pt;
       color: #F59E0B;
-      margin: 0 0 4px;
+      margin: 0 0 2px;
     }
 
     .flyer-phone-big {
       font-family: var(--font-display);
-      font-size: 28pt;
+      font-size: 25pt;
       font-weight: 800;
       color: #FFFFFF;
       line-height: 1;
-      margin: 2px 0 6px;
+      margin: 2px 0 5px;
     }
 
     .flyer-meta {
-      font-size: 9.5pt;
+      font-size: 8.6pt;
       color: #D1D5DB;
-      line-height: 1.45;
+      line-height: 1.4;
     }
 
     .qr-box {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       background: #121417;
       border: 1px solid #3E4652;
       border-radius: 8px;
-      padding: 10px 12px;
+      padding: 8px 10px;
       flex-shrink: 0;
     }
 
     .qr-svg-wrap {
-      width: 96px;
-      height: 96px;
+      width: 86px;
+      height: 86px;
       background: #FFFFFF;
       padding: 4px;
       border-radius: 4px;
